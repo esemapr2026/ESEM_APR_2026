@@ -1,0 +1,27 @@
+diff --git a/incorrect.cpp b/correct.cpp
+index 81710e4..0d4e1d5 100644
+--- a/incorrect.cpp
++++ b/correct.cpp
+@@ -2,10 +2,10 @@
+ #define int long long
+ using namespace std;
+ const int QAQ=110,mo=998244353;
+-int n,a[QAQ],b[QAQ];
++int n,a[QAQ];
+ struct xxx {int op,x;} c[QAQ*2];
+ bool cmp(xxx a,xxx b) {return a.x>b.x;}
+-int qz0[QAQ],qz1[QAQ];
++int qz0[QAQ*2],qz1[QAQ*2];
+ int ksm(int x,int k)
+ {
+ 	int da=1;
+@@ -17,8 +17,7 @@ inline void jia(int &x,int y) {x=(x+y)%mo;}
+ signed main()
+ {
+ 	cin>>n>>x;
+-	int sum=0;
+-	for(int i=1;i<=n;i++) cin>>a[i],x-=a[i],a[i]=min(a[i],n),c[i]={0,a[i]};
++	for(int i=1;i<=n;i++) cin>>a[i],x-=a[i],c[i]={0,a[i]};
+ 	for(int i=1;i<=n;i++) c[n+i]={1,i-1};
+ 	sort(c+1,c+n*2+1,cmp);
+ 	for(int i=1;i<=2*n;i++)

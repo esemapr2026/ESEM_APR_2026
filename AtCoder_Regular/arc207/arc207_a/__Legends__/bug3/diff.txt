@@ -1,0 +1,22 @@
+diff --git a/incorrect.cpp b/correct.cpp
+index 031f6f9..d27b5d0 100644
+--- a/incorrect.cpp
++++ b/correct.cpp
+@@ -28,7 +28,7 @@ const int N=1e2+5;
+ const int mod=998244353;
+ int n,x,a[N],f[2][N][N*N],opt;
+ ll sum;
+-PII p[N];
++PII p[N<<1];
+ #define add(x,y) x=(x+y>=mod?x+y-mod:x+y)
+ void solve(){
+ 	read(n);read(x);
+@@ -41,7 +41,7 @@ void solve(){
+ 	int cnt0=0,cnt1=0;
+ 	for(int i=1;i<=2*n;i++){
+ 		opt^=1;
+-		for(int j=0;j<=min(cnt0,cnt1);j++)
++		for(int j=0;j<=cnt0;j++)
+ 			for(int k=0;k<=lim;k++)
+ 				f[opt][j][k]=0;
+ 		if(!p[i].second){			

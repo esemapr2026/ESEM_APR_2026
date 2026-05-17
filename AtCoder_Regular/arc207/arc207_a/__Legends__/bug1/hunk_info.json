@@ -1,0 +1,12 @@
+{
+    "diff_path": ".\\arc207\\arc207_a\\__Legends__\\bug1\\diff.txt",
+    "buggy_line_number": 5,
+    "hunk_number": 4,
+    "hunk_buggy_lines": [
+        1,
+        1,
+        2,
+        1
+    ],
+    "category": "multi_hunk_multi_line"
+}
